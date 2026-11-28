@@ -4,5 +4,5 @@ aliases: []
 ---
 
 ## Definition
-- Does not meet full criteria for major depression, Bipolar I, Bipolar II, or cyclothimia
+- Does not meet full criteria for [major depression](../depression/major-depression.md), Bipolar I, [Bipolar II](bipolar-ii-disorder.md), or cyclothimia
 - Often due to timing or length of symptoms

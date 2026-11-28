@@ -8,7 +8,7 @@ aliases: [Bipolar II, bipolar II]
 - No history of mania 
 
 ## Possible DSM-V Specifiers w/ Bipolar II
-- **Anxious Distress**: Associated w/ higher suicide risk, longer duration of illness, and greater likelihood of non response. Requires 2+:
+- **Anxious Distress**: Associated w/ higher [suicide](../suicide/suicide.md) risk, longer duration of illness, and greater likelihood of non response. Requires 2+:
   - Feeling keyed up
   - Feeling on edge
   - Difficulty concentrating due to worry

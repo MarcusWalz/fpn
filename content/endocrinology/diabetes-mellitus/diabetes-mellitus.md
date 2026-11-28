@@ -221,7 +221,7 @@ Note: ASCVD, atherosclerotic cardiovascular disease; MASH, metabolic dysfunction
   - T1 Diabetes Distress Scale (T1-DDS)
   - Hypoglycemia Fear Survey-II (HFS-II W)
   - Insulin Treatment Appraisal Scale (ITAS)
-  - PHQ-9 + GAD-7
+  - [PHQ](../../mental-health/examination/patient-health-questionairre.md)-9 + GAD-7
 
 **Table 5.4—Changes in medications during fasting** [@ADA_2026]
 
