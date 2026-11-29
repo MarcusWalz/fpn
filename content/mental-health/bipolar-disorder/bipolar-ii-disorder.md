@@ -4,7 +4,7 @@ aliases: [Bipolar II, bipolar II]
 ---
 
 ## Defintion
-- [Hypomanic episode](hypomanic-episode.md) + Major depression
+- [Hypomanic episode](hypomanic-episode.md) + [Major depression](../depression/major-depression.md)
 - No history of mania 
 
 ## Possible DSM-V Specifiers w/ Bipolar II

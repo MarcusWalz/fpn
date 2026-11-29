@@ -1,5 +1,5 @@
 ---
-title: Antepartum Disorders
+title: Antepartum
 legacy: OB/Antepartum/
 planned:
     - title: Ectopic Pregnancy

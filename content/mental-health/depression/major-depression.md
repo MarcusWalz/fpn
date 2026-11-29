@@ -13,7 +13,7 @@ aliases: []
   - **Fatigue**, nearly every day
   - **Feelings of worthlessness** or **inappropriate guilt**, nearly every day 
   - **Diminished ability to think or concentrate**, or **indecisiveness** nearly every day
-  - Recurrent **thoughts of death**, suicidal ideation, or a suicide attempt
+  - Recurrent **thoughts of death**, suicidal ideation, or a [suicide](../suicide/suicide.md) attempt
 - Cause clinically significant impairment in functioning
 - Not attributable to another substance or medical condition
 
@@ -29,4 +29,4 @@ Note: Common in Bipolar I, but not required for diagnosis
 - **Seasonal Component** - Component of Seasonal Affective Disorder
 
 ## Screening
-- Screen with PHQ 2 or 9
+- Screen with [PHQ](../examination/patient-health-questionairre.md) 2 or 9
