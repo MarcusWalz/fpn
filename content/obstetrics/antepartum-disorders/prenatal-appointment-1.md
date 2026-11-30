@@ -12,7 +12,7 @@ aliases: []
 - Ask about **anxiety, depression, and other mental health issues**
 - Ask about **medical diagnoses that increase risks in pregnancy**
   - Hypertension
-  - Diabetes
+  - [Diabetes](../../endocrinology/diabetes-mellitus/diabetes-mellitus.md)
   - Heart Disease
   - Seizures
   - Kidney Disease
@@ -55,7 +55,7 @@ aliases: []
 - Hemoglobin and Hematocrit
 - Hepatitis B surface antigen and Hepatitis C antibody 
 - HIV 
-- Offer NIPT
+- Offer [NIPT](../examination/noninvasive-prenatal-testing.md)
 - PAP test
 - Varicella and Rubella titers
 

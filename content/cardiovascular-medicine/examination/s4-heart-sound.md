@@ -10,7 +10,7 @@ aliases: [S4]
 - Heard best with the bell of the stethoscope in the mitral area with the patient in a left lateral position
 
 ## Timing
-- Early diastolic sound that is heard immediately after S2
+- Early diastolic sound that is heard immediately after [S2](s2-heart-sound.md)
 - "Kentucky" cadence
 
 ## Occurance
