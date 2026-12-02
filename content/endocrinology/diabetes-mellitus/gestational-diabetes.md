@@ -3,7 +3,15 @@ title: Gestational Diabetes
 aliases: [Gestational DM, GDM, gestational diabetes, Gestational diabetes, gestational dm, gestational diabetes mellitus]
 ---
 
-## Overview
+## Why it matters
+Gestational DM is associated with many risks including:
+- [Preeclampsia](../../obstetrics/antepartum-disorders/preeclampsia.md)
+- Fetal Macrosomia/Shoulder Dystocia
+- Birth Trauma
+- Operative Delivery
+- Neonatal mortality
+- Newborn complications
+
 ### Screening
 **Table 2.8—Screening for and diagnosis of GDM** [@ADA_2026]
 
@@ -21,11 +29,11 @@ aliases: [Gestational DM, GDM, gestational diabetes, Gestational diabetes, gesta
 
 *Step 1:*
 - 24-28 weeks gestation; 50-g *nonfasting* OGTT, measurement @ 1hr.
-- Test (+) if 1hr PG ≥130. Then proceed to 100-g OGTT
+- **Test (+) if 1hr PG ≥130**. Then proceed to 100-g OGTT
 
 *Step 2:*
 - 100-g **fasting** OGTT
-- Test (+) when 2+/4 ≥ following values (Carpenter-Coustan criteria):
+- **Test (+) when 2+/4** ≥ following values (Carpenter-Coustan criteria):
 
 | Time | Plasma glucose |
 |---|---|

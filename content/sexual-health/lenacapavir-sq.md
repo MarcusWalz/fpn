@@ -3,7 +3,6 @@ title: Lenacapavir SQ
 aliases: [LEN-SQ]
 ---
 
- 
 ## Guidelines for use of SQ Lenacapavir
 Adapted from: (https://www.cdc.gov/mmwr/volumes/74/wr/mm7435a1.htm) and (https://nccc.ucsf.edu/clinical-resources/prep-resources/prep-quick-guide/)
  

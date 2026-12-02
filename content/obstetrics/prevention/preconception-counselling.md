@@ -72,7 +72,7 @@ Discontinue known/suspected teratogens.
 
 ## Disease Specific Recommendations
 ### Obesity
-- Obesity is thought to reduce fertility and fecundity[@delcore.yvettelacoursiere_2016]. Furthermore it is associated with increased risk of preeclampsia, LGA infants, shoulder dystocia, C-section, stillbirth, and neonatal death. Congenital malformations are also more common.[@close.etal_2023]
+- Obesity is thought to reduce fertility and fecundity[@delcore.yvettelacoursiere_2016]. Furthermore it is associated with increased risk of [preeclampsia](../antepartum-disorders/preeclampsia.md), LGA infants, shoulder dystocia, C-section, stillbirth, and neonatal death. Congenital malformations are also more common.[@close.etal_2023]
 - **Most significant impacts appear to occur at BMI >35**
 - If overweight/obese, modelling suggests **weight loss of 10% may reduce some complications** (preeclampsia, [gestational diabetes](../../endocrinology/diabetes-mellitus/gestational-diabetes.md), indicated preterm delivery, macrosomia, and stillbirth). 20-30% would likely decrease rates of cesarean delivery, shoulder dystocia, neonatal intensive care unit stay of >=48 hours, and in-hospital newborn mortality.[@schummers.etal_2015]
 - Interventions: Intensive individual counselling, dietary support, behavioral/exercise modifications.
