@@ -48,7 +48,7 @@ Discontinue known/suspected teratogens.
 |ADHD|Shared decision making. Consider discontinuing just for early pregnancy|
 |Bipolar and Psychotic Disorders|**Avoid Risperidone** Others may be safe but more studies are needed|
 |[Diabetes Mellitus](../../endocrinology/diabetes-mellitus/diabetes-mellitus.md)|*Insulin* does not cross placenta. Shared decision making about *metformin* and *glyburide*. Avoid other meds|
-|Hypertension|**ACE-i**, **ARB**s, **Renin inhibitors**, and **mineralocorticoid receptor antagoinsis** are contraindicated in pregnancy. *Nifedepine ER*, *Labatelol* and *Methyldopa* are preferred|
+|Hypertension|**ACE-i**, **ARB**s, **Renin inhibitors**, and **[mineralocorticoid](../../endocrinology/pathology-and-laboratory-medicine/mineralocorticoid.md) receptor antagoinsis** are contraindicated in pregnancy. *Nifedepine ER*, *Labatelol* and *Methyldopa* are preferred|
 |Hyperthyroidism| 1st trimester - Use *propyithiouracil*. 2nd/3rd trimesters - Use *Methimazole*|
 |Opioid Use Disorder|*Methadone* and *Buprenorphine* preferred over naltrexone. Medical withdrawl NOT recommended|
 |Seizure Disorders|Antiepileptic monotherapy @ lowest possible dose. *Lamotrigine* or *Levetiracetam* preferred. Avoid **valproate**, **carbamazepine**, **phenytoin** and **phenobarbital**. Encourage high daily doses of *folic acid*|

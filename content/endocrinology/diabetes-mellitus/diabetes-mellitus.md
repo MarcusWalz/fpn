@@ -100,7 +100,7 @@ Note: GDM, gestational diabetes mellitus; IFG, impaired fasting glucose; IGT, im
 | Common comorbidities (e.g., obesity, OSA, and MASLD) | ✓ |  | ✓ |
 | ⬆BP or abnormal lipids | ✓ |  | ✓ |
 | Macrovascular and microvascular complications | ✓ |  | ✓ |
-| Hypoglycemia: awareness, frequency, causes, and timing of episodes | ✓ | ✓ | ✓ |
+| [Hypoglycemia](../hypoglycemic-disorders/hypoglycemia.md): awareness, frequency, causes, and timing of episodes | ✓ | ✓ | ✓ |
 | Hemoglobinopathies or anemias | ✓ |  | ✓ |
 | Last dental visit | ✓ |  | ✓ |
 | Last foot exam | ✓ |  | ✓ |
@@ -286,7 +286,7 @@ Note: DPP-4, dipeptidyl peptidase 4; GLP-1, glucagon-like peptide 1; SGLT2, sodi
   - Diabetes Education
   - CGMs
   - Modification of DM treatment during illness
-    - Hold Metformin and SGLT2i if not PO or AKI occurs
+    - Hold Metformin and SGLT2i if not PO or [AKI](../../nephrology/organ-failure/acute-kidney-injury.md) occurs
     - Hold GLP-1s in GI illness
     - Hold sulfonylureas w/ Abx and azoles
   - If hypoglycemic unaware, relax glycemic goals for a few weeks to allow counterregulation to reoccur and support hypoglycemic awareness
@@ -500,7 +500,7 @@ Note: This table represents a consensus framework for considering treatment goal
 | ***DKA*** | |
 | Diabetes/hyperglycemia | Glucose ≥200 mg/dL (11.1 mmol/L) or prior history of diabetes |
 | Ketosis | β-Hydroxybutyrate concentration ≥3.0 mmol/L or urine ketone strip 2+ or greater |
-| Metabolic acidosis | pH <7.3 and/or bicarbonate concentration <18 mmol/L |
+| [Metabolic acidosis](../../nephrology/acid-and-base-disorders/metabolic-acidosis.md) | pH <7.3 and/or bicarbonate concentration <18 mmol/L |
 | ***HHS*** | |
 | Hyperglycemia | Plasma glucose ≥600 mg/dL (33.3 mmol/L) |
 | Hyperosmolarity | Calculated effective serum osmolality >300 mOsm/kg (calculated as [2 × Na⁺ (mmol/L) + glucose (mmol/L)] or total serum osmolality >320 mOsm/kg [2 × Na⁺ (mmol/L) + glucose (mmol/L) + urea (mmol/L)] |

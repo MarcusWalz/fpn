@@ -54,7 +54,7 @@ aliases: [T1DM, T1-DM, Type 1 DM]
 ### Sensory Impairment
 - Hearing impairment 2x nondiabetic population
 
-## Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises
+## Glycemic Goals, [Hypoglycemia](../hypoglycemic-disorders/hypoglycemia.md), and Hyperglycemic Crises
 ### Glycemic Goals
 - A1c <7.0%
 - Preprandial plasma glucose 80-130 mg/dL

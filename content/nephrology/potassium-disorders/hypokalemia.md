@@ -1,8 +1,10 @@
 ---
 title: Hypokalemia
-aliases: []
+aliases: [⬇K+]
 ---
 
 ## Overview
 
-- 
+## Causes
+- [Hyperaldosteronism](../../endocrinology/adrenal-disease/hyperaldosteronism.md)
+

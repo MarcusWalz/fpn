@@ -6,4 +6,4 @@ aliases: []
 ## Overview
 
 ## Possible effects
-- Hyperaldosteronism
+- [Hyperaldosteronism](hyperaldosteronism.md)

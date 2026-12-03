@@ -6,5 +6,5 @@ aliases: []
 ## Overview
 
 
-- Aldosterone (Primary)
+- [Aldosterone](aldosterone.md) (Primary)
 - Progesterone (Some activity)

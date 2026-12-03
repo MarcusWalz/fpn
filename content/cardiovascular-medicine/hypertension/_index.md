@@ -1,5 +1,6 @@
 ---
 title: Hypertension
+aliases: [⬆HTN,⬆ HTN]
 legacy: CV/Htn/
 planned:
     - title: Antihypertensive Selection
