@@ -32,7 +32,7 @@ aliases: [Down Syndrome, down syndrom]
 - GI problems
 - immune deficiencies
 - thyroid disorders
-- diabetes
+- [diabetes](../endocrinology/diabetes-mellitus/diabetes-mellitus.md)
 - leukemia
 - sleep apnea
 - behavior disorders

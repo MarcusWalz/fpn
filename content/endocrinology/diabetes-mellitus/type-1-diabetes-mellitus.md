@@ -70,7 +70,7 @@ aliases: [T1DM, T1-DM, Type 1 DM]
   - Diabetes Education
   - CGMs
   - Modification of DM treatment during illness
-    - Hold Metformin and SGLT2i if not PO or AKI occurs
+    - Hold Metformin and SGLT2i if not PO or [AKI](../../nephrology/organ-failure/acute-kidney-injury.md) occurs
     - Hold GLP-1s in GI illness
     - Hold sulfonylureas w/ Abx and azoles
   - If hypoglycemic unaware, relax glycemic goals for a few weeks to allow counterregulation to reoccur and support hypoglycemic awareness

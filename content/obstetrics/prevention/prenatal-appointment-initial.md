@@ -35,7 +35,7 @@ aliases: []
 - Spinal Muscular Atrophy
 - Neural Tube Defects
 - Congenital Heart Defects
-- Down Syndrome
+- [Down Syndrome](../../genetics/trisomy-21.md)
 - Tay-Sachs Disease
 - Cystic Fibrosis
 - Developmental delay
