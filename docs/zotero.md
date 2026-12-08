@@ -22,10 +22,10 @@ Every Zotero item now has a **Citation Key**, shown at the top of the item's Inf
 |---|---|
 | `Targets were lowered [@whelton2018].` | Targets were lowered¹ |
 | `[@whelton2018; @carey2022]` | ¹˒² |
-| `[@harrison, p. 312]` | ³⁽ᵖ· ³¹²⁾ (the page shows next to the number) |
+| `[@harrison, p. 312]` | ³ (the page shows in the References list) |
 
 - Numbers follow the order sources first appear on the page, and the same source keeps its number.
-- Page numbers and other locators (`, p. 312`, `, ch. 4`) appear inline with the number, AMA style, so each citation keeps its own page. The References list shows each source once, without pages.
+- Page numbers and other locators (`, p. 312`, `, ch. 4`) appear at the end of the source's entry in the References list, not in the text. Each source is listed once, with everything you cited from it: `Cited: p. 312; table 4.`
 - The formatted list is added at the end of your `## References` heading's section. If the page has no such heading, one is added.
 - A key that isn't in the library shows up in the editor's **Problems** list, and `fpn check` fails, so typos can't reach the public site.
 

@@ -8,6 +8,7 @@ import (
 	"os"
 	"path/filepath"
 	"regexp"
+	"slices"
 	"sort"
 	"strings"
 )
@@ -209,16 +210,17 @@ type citeState struct {
 	lib     Library
 	order   []string
 	num     map[string]int
-	unknown map[string]bool // cited keys not in the library
+	locs    map[string][]string // pages, tables… cited per key, in order, no repeats
+	unknown map[string]bool     // cited keys not in the library
 	warns   []string
 }
 
 func newCiteState(lib Library) *citeState {
-	return &citeState{lib: lib, num: map[string]int{}, unknown: map[string]bool{}}
+	return &citeState{lib: lib, num: map[string]int{}, locs: map[string][]string{}, unknown: map[string]bool{}}
 }
 
 // preprocess replaces [@key], [@a; @b] and [@key, p. 12] with superscript
-// citation links (raw HTML). Lines inside code fences and [@x](url) links are
+// citation links (raw HTML). Locators go to the reference list. Lines inside code fences and [@x](url) links are
 // left alone. Line structure is preserved.
 func (c *citeState) preprocess(src []byte) []byte {
 	if !bytes.Contains(src, []byte("[@")) && !bytes.Contains(src, []byte("[-@")) {
@@ -236,7 +238,7 @@ func (c *citeState) preprocess(src []byte) []byte {
 			continue
 		}
 		var out strings.Builder
-		last := 0
+		last, prev := 0, ""
 		for _, m := range citeRe.FindAllStringSubmatchIndex(line, -1) {
 			if m[1] < len(line) && line[m[1]] == '(' {
 				continue // a normal link like [@someone](https://…)
@@ -250,11 +252,15 @@ func (c *citeState) preprocess(src []byte) []byte {
 			// "[@a][@b]") are joined with a comma, like a group: ¹,².
 			before := strings.TrimRight(line[last:m[0]], " \t")
 			if before == "" && last > 0 {
+				if html == prev { // same source again, e.g. another page: one number is enough
+					last = m[1]
+					continue
+				}
 				before = `<sup class="cite">,</sup>`
 			}
 			out.WriteString(before)
 			out.WriteString(html)
-			last = m[1]
+			last, prev = m[1], html
 		}
 		if last > 0 {
 			out.WriteString(line[last:])
@@ -290,16 +296,18 @@ func (c *citeState) render(inner string) (string, bool) {
 				c.num[key] = n
 			}
 			label = fmt.Sprintf(`<a href="#ref-%d">%d</a>`, n, n)
-			// Locators (pages, chapters…) show inline, AMA style: ¹⁽ᵖ· ⁵²⁹⁾.
-			if locator != "" {
-				label += `<span class="cite-loc">(` + html.EscapeString(locator) + `)</span>`
+			// Locators (pages, tables…) show in the reference list, not in the text.
+			if locator != "" && !slices.Contains(c.locs[key], locator) {
+				c.locs[key] = append(c.locs[key], locator)
 			}
 		} else {
 			c.unknown[key] = true
 			c.warns = append(c.warns, fmt.Sprintf(`unknown citation "@%s" (not in the references library)`, key))
 			label = `<span class="cite-missing" title="Not found in the references library">?` + html.EscapeString(key) + `</span>`
 		}
-		parts = append(parts, label)
+		if !slices.Contains(parts, label) {
+			parts = append(parts, label)
+		}
 	}
 	return `<sup class="cite">` + strings.Join(parts, ",") + `</sup>`, true
 }
@@ -315,7 +323,11 @@ func (c *citeState) appendReferences(body string) string {
 	var list strings.Builder
 	list.WriteString(`<ol class="citations">`)
 	for i, key := range c.order {
-		fmt.Fprintf(&list, `<li id="ref-%d">%s</li>`, i+1, formatRef(c.lib[key]))
+		loc := ""
+		if l := c.locs[key]; len(l) > 0 {
+			loc = ` <span class="cite-loc">Cited: ` + html.EscapeString(strings.TrimRight(strings.Join(l, "; "), ".")) + `.</span>`
+		}
+		fmt.Fprintf(&list, `<li id="ref-%d">%s%s</li>`, i+1, formatRef(c.lib[key]), loc)
 	}
 	list.WriteString(`</ol>`)
 	if loc := refsHeadingRe.FindStringIndex(body); loc != nil {
