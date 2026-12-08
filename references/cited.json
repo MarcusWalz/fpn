@@ -1025,6 +1025,57 @@
     "volume": "90"
   },
   {
+    "id": "lavan.etal_2017",
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          12,
+          8
+        ]
+      ]
+    },
+    "author": [
+      {
+        "family": "Lavan",
+        "given": "Amanda Hanora"
+      },
+      {
+        "family": "Gallagher",
+        "given": "Paul"
+      },
+      {
+        "family": "Parsons",
+        "given": "Carole"
+      },
+      {
+        "family": "O'Mahony",
+        "given": "Denis"
+      }
+    ],
+    "citation-key": "lavan.etal_2017",
+    "container-title": "Age and Ageing",
+    "container-title-short": "Age Ageing",
+    "DOI": "10.1093/ageing/afx005",
+    "ISSN": "0002-0729, 1468-2834",
+    "issued": {
+      "date-parts": [
+        [
+          "2017",
+          1,
+          23
+        ]
+      ]
+    },
+    "language": "en",
+    "page": "ageing;afx005v1",
+    "source": "DOI.org (Crossref)",
+    "title": "STOPPFrail (Screening Tool of Older Persons Prescriptions in Frail adults with limited life expectancy): consensus validation",
+    "title-short": "STOPPFrail (Screening Tool of Older Persons Prescriptions in Frail adults with limited life expectancy)",
+    "type": "article-journal",
+    "URL": "https://academic.oup.com/ageing/article-lookup/doi/10.1093/ageing/afx005"
+  },
+  {
     "id": "marzani.neff_2021",
     "abstract": "Bipolar disorders are common, recurrent mental health conditions of variable severity that are difficult to diagnose. Affected individuals have higher rates of other mental health disorders, substance use disorders, and comorbid chronic medical illnesses. New diagnostic criteria and specifiers with attention on mixed features and anxious distress aid the physician in recognizing episode severity and prognosis. Physicians should consider bipolar disorder in any patient presenting with depression. Pharmacotherapy with mood stabilizers, such as lithium, anticonvulsants, and antipsychotics, is a first-line treatment that should be continued indefinitely because of the risk of patient relapse. Active lifestyle approaches include good nutrition, exercise, sleep hygiene, and proper weight management. Monotherapy with antidepressants is contraindicated during episodes with mixed features, manic episodes, and in bipolar I disorder. Ongoing management involves monitoring for suicidal ideation, substance use disorders, treatment adherence, and recognizing medical complications of pharmacotherapy. Psychotherapy is a useful adjunct to pharmacotherapy. Patients and their support systems should be educated about the chronic nature of this illness, possible relapse, suicidality, environmental triggers (e.g., seasonal light changes, shift work, other circadian disruption), and the effectiveness of early intervention to reduce complications.",
     "accessed": {
@@ -1182,7 +1233,7 @@
     "author": [
       {
         "family": "Oakley",
-        "given": ""
+        "given": "Amanda"
       }
     ],
     "citation-key": "oakley_2023",

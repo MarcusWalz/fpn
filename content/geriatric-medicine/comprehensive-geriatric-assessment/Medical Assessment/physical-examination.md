@@ -101,7 +101,6 @@ aliases: []
   - Hallux valgus
   - Hammer toe
   - Claw toe
-
 ## Neuro
 - Non neurologic disorders may complicate evaluation (i.e. visual/hearing deficits, arthritis) 
 - Symmetry is often reassuring
@@ -123,35 +122,21 @@ aliases: []
 - Reaction time increases w/ age as peripheral nerves slow.
 - Coordination often decreases but should not impair function
 
-### Gait and posture
+### Gait and posturen (PT assessment)
+- gait velocity of < 1 m/sec = ⬆⬆ mortality risk
+- Aging has little effect on walking cadence or posture - Issues = dysfunction
+  - Evaluate postural control w/ Romberg Test
  
-All components of gait should be assessed; they include initiation of walking; step length, height, symmetry, continuity, and cadence (rhythm); velocity (speed of walking); stride width; and walking posture. Sensation, musculoskeletal and motor control, and attention, which are necessary for independent, coordinated walking, must also be considered.
- 
-Normal age-related findings may include the following:
-Shorter steps, possibly because calf muscles are weak or because balance is poor
-Reduced gait velocity in patients > 70 because steps are shorter
-Increased time in double stance (when both feet are on the ground), which may be due to impaired balance or fear of falling
-Reduced motion in some joints (eg, ankle plantar flexion just before the back foot lifts off, pelvic motion in the frontal and transverse planes)
-Slight changes in walking posture (eg, greater downward pelvic rotation, possibly due to a combination of increased abdominal fat, abdominal muscle weakness, and tight hip flexor muscles; a slightly greater turn-out of the toes, possibly due to loss of hip internal rotation or to an attempt to increase lateral stability)
- 
-In people with a gait velocity of < 1 m/sec, mortality risk is significantly increased.
- 
-Aging has little effect on walking cadence or posture; typically, the elderly walk upright unless a disorder is present ( Some Causes of Gait Dysfunction).
- 
-Some Causes of Gait Dysfunction
- 
-Overall postural control is evaluated using Romberg test (patients stand with feet together and eyes closed). Safety is paramount, and a clinician doing the Romberg test must be in position to prevent the patient from falling. With aging, postural control is often impaired, and postural sway (movement in the anteroposterior plane when patients remain stationary and upright) may increase.
- 
-Reflexes
- 
-The deep tendon reflexes are checked. Aging usually has little effect on them. However, eliciting the Achilles tendon reflex may require special techniques (eg, testing while patients kneel with their feet over the edge of a bed and with their hands clasped). A diminished or absent reflex, present in nearly half of elderly patients, may be normal. It occurs because tendon elasticity decreases and nerve conduction in the tendon’s long reflex arc slows. Asymmetric Achilles tendon reflexes usually indicate a disorder (eg, sciatica).
- 
-Cortical release reflexes (known as pathologic reflexes), which include snout, sucking, and palmomental reflexes, commonly occur in elderly patients without detectable brain disorders (eg, dementia). Babinski reflex (extensor plantar response) in elderly patients is abnormal; it indicates an upper motor neuron lesion, often cervical spondylosis with partial cord compression.
- 
-Sensation
- 
-Evaluation of sensation includes touch (using a skin prick test), cortical sensory function, temperature sense, proprioception (joint position sense), and vibration sense testing. Aging has limited effects on sensation. Many elderly patients report numbness, especially in the feet. It may result from a decrease in size of fibers in the peripheral nerves, particularly the large fibers. Nonetheless, patients with numbness should be checked for peripheral neuropathies. In many patients, no cause of numbness can be identified.
- 
-Many elderly people lose vibratory sensation below the knees. It is lost because small vessels in the posterior column of the spinal cord change. However, proprioception, which is thought to use a similar pathway, is unaffected.
- 
-​
+### Reflexes
+- Check deep tendon reflexes. Aging should not effect except Achilles; only dysfunctional if asymmetric. 
+- Pathologic reflexes (snout, sucking, palmomental) may not be pathologic
+- **Babinski** is always abnormal = UMN (often cervical spondylosis w/ compression)
+
+### Sensation
+- Aging should not meaningfully effect:
+  - touch (using a skin prick test)
+  - cortical sensory function
+  - temperature
+  - proprioception
+  - vibration (may be lost below knees)
+- Numbness, especially in the feet may result from a decrease in size of fibers in the peripheral nerves, particularly the large fibers. Check for peripheral neuropathies though no cause may be found

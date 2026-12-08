@@ -1,6 +1,6 @@
 ---
 title: STOPP-START Version 3
-aliases: [STOPP-START]
+aliases: [STOPP-START, START-STOPP]
 ---
 
 Published 2023 in European Geriatric Medicine [@omahony.etal_2023]. 
