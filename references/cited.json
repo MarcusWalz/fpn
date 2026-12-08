@@ -40,6 +40,124 @@
     "volume": "1"
   },
   {
+    "id": "acogcommitteeonclinicalpracticeguidelines-obstetrics_2023a",
+    "abstract": "PURPOSE:\n              To review evidence on the current understanding of mental health conditions in pregnancy and postpartum, with a focus on mood and anxiety disorders, and to outline guidelines for screening and diagnosis that are consistent with best available scientific evidence. The conditions or symptoms reviewed include depression, anxiety and anxiety-related disorders, bipolar disorder, suicidality, and postpartum psychosis. For information on psychopharmacologic treatment and management, refer to American College of Obstetricians and Gynecologists (ACOG) Clinical Practice Guideline Number 5, “Treatment and Management of Mental Health Conditions During Pregnancy and Postpartum” (1).\n            \n            \n              TARGET POPULATION:\n              Pregnant or postpartum individuals with mental health conditions. Onset of these conditions may have predated the perinatal period or may have occurred for the first time in pregnancy or the first year postpartum or may have been exacerbated in that time.\n            \n            \n              METHODS:\n              This guideline was developed using an a priori protocol in conjunction with a writing team consisting of one specialist in obstetrics and gynecology and one maternal–fetal medicine subspecialist appointed by the ACOG Committee on Clinical Practice Guidelines–Obstetrics and two external subject matter experts. ACOG medical librarians completed a comprehensive literature search for primary literature within Cochrane Library, Cochrane Collaboration Registry of Controlled Trials, EMBASE, PubMed, and MEDLINE. Studies that moved forward to the full-text screening stage were assessed by two authors from the writing team based on standardized inclusion and exclusion criteria. Included studies underwent quality assessment, and a modified GRADE (Grading of Recommendations Assessment, Development and Evaluation) evidence-to-decision framework was applied to interpret and translate the evidence into recommendation statements.\n            \n            \n              RECOMMENDATIONS:\n              This Clinical Practice Guideline includes recommendations on the screening and diagnosis of perinatal mental health conditions including depression, anxiety, bipolar disorder, acute postpartum psychosis, and the symptom of suicidality. Recommendations are classified by strength and evidence quality. Ungraded Good Practice Points are included to provide guidance when a formal recommendation could not be made because of inadequate or nonexistent evidence.",
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          12,
+          2
+        ]
+      ]
+    },
+    "author": [
+      {
+        "literal": "ACOG Committee on Clinical Practice Guidelines–Obstetrics"
+      }
+    ],
+    "citation-key": "acogcommitteeonclinicalpracticeguidelines-obstetrics_2023a",
+    "container-title": "Obstetrics & Gynecology",
+    "DOI": "10.1097/AOG.0000000000005200",
+    "ISSN": "0029-7844, 1873-233X",
+    "issue": "6",
+    "issued": {
+      "date-parts": [
+        [
+          "2023",
+          6
+        ]
+      ]
+    },
+    "language": "en",
+    "page": "1232–1261",
+    "source": "DOI.org (Crossref)",
+    "title": "ACOG Clinical Practice Guideline No. 4: Screening and Diagnosis of Mental Health Conditions During Pregnancy and Postpartum",
+    "title-short": "ACOG Clinical Practice Guideline No. 4",
+    "type": "article-journal",
+    "URL": "https://www.ovid.com/10.1097/AOG.0000000000005200",
+    "volume": "141"
+  },
+  {
+    "id": "acogcommitteeonobstetricpractice_2016",
+    "abstract": "Immediate postpartum long-acting reversible contraception (LARC) has the potential to reduce unintended and short-interval pregnancy. Women should be counseled about all forms of postpartum contraception in a context that allows informed decision making. Immediate postpartum LARC should be offered as an effective option for postpartum contraception; there are few contraindications to postpartum intrauterine devices and implants. Obstetrician–gynecologists and other obstetric care providers should discuss LARC during the antepartum period and counsel all pregnant women about options for immediate postpartum initiation. Education and institutional protocols are needed to raise clinician awareness and to improve access to immediate postpartum LARC insertion. Obstetrician–gynecologists and other obstetric care providers should incorporate immediate postpartum LARC into their practices, counsel women appropriately about advantages and risks, and advocate for institutional and payment policy changes to support provision.",
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          12,
+          2
+        ]
+      ]
+    },
+    "author": [
+      {
+        "family": "ACOG Committee on Obstetric Practice",
+        "given": ""
+      }
+    ],
+    "citation-key": "acogcommitteeonobstetricpractice_2016",
+    "collection-title": "No. 670",
+    "container-title": "Obstetrics & Gynecology",
+    "container-title-short": "Obstet Gynecol",
+    "issue": "2",
+    "issued": {
+      "date-parts": [
+        [
+          "2016",
+          8
+        ]
+      ]
+    },
+    "language": "en",
+    "page": "e32-e37",
+    "publisher": "American College of Obstetricians and Gynecologists",
+    "publisher-place": "Washington, D.C.",
+    "source": "DOI.org (Crossref)",
+    "title": "Immediate Postpartum Long‐Acting Reversible Contraception",
+    "type": "article-journal",
+    "volume": "128"
+  },
+  {
+    "id": "acogcommitteeopinion_2020",
+    "abstract": "ABSTRACT:Group B streptococcus (GBS) is the leading cause of newborn infection. The primary risk factor for neonatal GBS early-onset disease (EOD) is...",
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          12,
+          2
+        ]
+      ]
+    },
+    "author": [
+      {
+        "family": "ACOG Committee Opinion",
+        "given": ""
+      }
+    ],
+    "citation-key": "acogcommitteeopinion_2020",
+    "container-title": "Obstetrics & Gynecology",
+    "DOI": "10.1097/AOG.0000000000003668",
+    "issue": "2",
+    "issued": {
+      "date-parts": [
+        [
+          "2020",
+          2
+        ]
+      ]
+    },
+    "language": "en",
+    "page": "e51-e72",
+    "source": "journals.lww.com",
+    "title": "Prevention of Group B Streptococcal Early-Onset... : Obstetrics & Gynecology",
+    "title-short": "Prevention of Group B Streptococcal Early-Onset...",
+    "type": "article-journal",
+    "URL": "https://journals.lww.com/greenjournal/fulltext/10.1097/aog.0000000000003668~prevention-of-group-b-streptococcal-early-onset-disease-in",
+    "volume": "132"
+  },
+  {
     "id": "amann.etal_2015",
     "abstract": "ObjectivesBecause randomized clinical trials in bipolar disorder include restricted study populations, the possibilities for generalizing to real-world bipolar patients are limited. Naturalistic long-term data can add valuable information about the diversity of treatment, outcome and risk factors in bipolar disorder.MethodsAfter discharge from a psychiatric community hospital, 300 consecutively admitted ICD-10 bipolar I (n=158) and II (n=142) patients were followed-up naturalistically during for 4 years. Patients were assessed as to time to relapse, relapse in relation to index episode, prophylactic effects of prescribed medication, and risk factors for relapses such as prescribing attitudes, medication adherence, life events and alcohol use disorders.Results204 (68%) of 300 patients relapsed within 4 years, with a mean of 208 days (SD=356.2) until the next affective episode. Relapses correlated in a statistically significant manner with the index episode. Using a Kaplan survival analysis, only lithium delayed time to the next affective relapse in a statistically significant way. Survival was reduced in a statistically significant manner when prophylactic medication was replaced by the psychiatrist or stopped by the patient. In a sub-analysis of this cohort life events (n=222) and alcohol use disorders (n=284) were associated with more depressive episodes in bipolar I patients.ConclusionsEven though lithium seems more protective than other commonly used drugs, bipolar patients still suffer from a high relapse rate. Bad adherence, life events and alcohol use disorders are hereby major risk factors. The results urge for further and more holistic treatment approaches in bipolar disorder.",
     "accessed": {
@@ -279,6 +397,64 @@
     "volume": "87"
   },
   {
+    "id": "bull.etal_2022",
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          12,
+          2
+        ]
+      ]
+    },
+    "author": [
+      {
+        "family": "Bull",
+        "given": "Marilyn J."
+      },
+      {
+        "family": "Trotter",
+        "given": "Tracy"
+      },
+      {
+        "family": "Santoro",
+        "given": "Stephanie L."
+      },
+      {
+        "family": "Christensen",
+        "given": "Celanie"
+      },
+      {
+        "family": "Grout",
+        "given": "Randall W."
+      },
+      {
+        "literal": "THE COUNCIL ON GENETICS"
+      }
+    ],
+    "citation-key": "bull.etal_2022",
+    "container-title": "Pediatrics",
+    "DOI": "10.1542/peds.2022-057010",
+    "ISSN": "0031-4005, 1098-4275",
+    "issue": "5",
+    "issued": {
+      "date-parts": [
+        [
+          "2022",
+          5,
+          1
+        ]
+      ]
+    },
+    "language": "en",
+    "page": "e2022057010",
+    "source": "DOI.org (Crossref)",
+    "title": "Health Supervision for Children and Adolescents With Down Syndrome",
+    "type": "article-journal",
+    "URL": "https://publications.aap.org/pediatrics/article/149/5/e2022057010/186778/Health-Supervision-for-Children-and-Adolescents",
+    "volume": "149"
+  },
+  {
     "id": "close.etal_2023",
     "abstract": "Primary care for women and other patients with similar reproductive potential can include a discussion about pregnancy and, depending on the patient’s intent, contraceptive care or preconception care. Folic acid supplementation of at least 400 mcg per day is recommended to reduce the risk of neural tube defects, because many pregnancies are unplanned. Having a body mass index of 18.5 to 24.9 kg per m2 before pregnancy also reduces complications. Patients with a history of bariatric surgery should delay pregnancy for at least 12 months post-procedure and ensure that their nutritional status is adequate before conception. It is essential to review the patient’s medications and chronic medical conditions to avoid teratogens and optimize treatment before conception to reduce maternal and fetal morbidity and mortality. Having a prepregnancy A1C level of less than 6.5% is strongly recommended for patients with diabetes mellitus to minimize congenital anomalies and complications. Vaccinations should be updated to prevent adverse outcomes related to infections. Infectious disease screenings should be updated before conception to allow for treatment, prophylaxis, or timing of pregnancy to avoid complications. Screening and counseling should be provided for substance use and potential environmental exposures to identify and mitigate detrimental exposures before pregnancy.",
     "accessed": {
@@ -445,6 +621,71 @@
     "volume": "151"
   },
   {
+    "id": "dalleur.etal_2025",
+    "abstract": "Aim\nThe present study aimed at contributing to STOPP/START.v3 by highlighting the new content of the criteria and by providing clinicians, students and researchers with a user-friendly presentation to facilitate medication review.\n\nFindings\nMore than half of STOPP/START.v3 criteria are new or significantly modified showing important update of this version. To improve the usability of the list, a practice tool (i.e. a single-entry table) is presented.\n\nMessage\nThe adoption in clinical practice of the extended list of STOPP/START.v3 criteria could be improved by this user-friendly presentation.\n\nSupplementary Information\nThe online version contains supplementary material available at 10.1007/s41999-025-01214-y.\n\nBackground\nThe STOPP/START criteria are aimed to be used by clinicians to perform medication review to optimize pharmacotherapy in older adults. The STOPP/START.version 3 (SS.v3) published in European Geriatric Medicine in 2023 updated and significantly extended the previous version. SS.v3 is more open to criticism for its poor usability in daily clinical practice. The present study aimed at contributing to SS.v3 by highlighting the new content of its criteria and by providing clinicians, students and researchers with a user-friendly presentation to facilitate medication review.\n\nMethods\nThe SS.v3 criteria were reviewed by seven geriatricians and clinical pharmacists with expertise in pharmacotherapy in older adults. The 190 SS.v3 criteria were carefully compared to the 115 SS.v2 criteria in order to identify the new ones and those with clinically significant modifications. A single-entry table was developed for the medications (STOPP.v3) and the medical conditions (START.v3).\n\nResults\nAmong the 133 STOPP.v3 criteria, we identified 54 new (41%) and 25 modified (19%) ones. The 57 START.v3 criteria include 24 new (42%) and 17 modified (30%) ones. The single-entry table is a comprehensive presentation of SSv3 in 3 pages. It is systematically organized and upfront presents the medication for the STOPP criteria and the condition for the START criteria, enhancing its usability.\n\nConclusion\nThis work highlights many new and modified SS.v3 criteria that clinicians, students and researchers should be aware of. The single-entry table for STOPP medications and START clinical conditions may facilitate medication review for older adults in daily clinical practice.\n\nSupplementary Information\nThe online version contains supplementary material available at 10.1007/s41999-025-01214-y.",
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          12,
+          8
+        ]
+      ]
+    },
+    "author": [
+      {
+        "family": "Dalleur",
+        "given": "O."
+      },
+      {
+        "family": "Sibille",
+        "given": "F. X."
+      },
+      {
+        "family": "Mouzon",
+        "given": "A."
+      },
+      {
+        "family": "Vaillant",
+        "given": "F."
+      },
+      {
+        "family": "Marien",
+        "given": "S."
+      },
+      {
+        "family": "Spinewine",
+        "given": "A."
+      },
+      {
+        "family": "Boland",
+        "given": "B."
+      }
+    ],
+    "citation-key": "dalleur.etal_2025",
+    "container-title": "European Geriatric Medicine",
+    "container-title-short": "Eur Geriatr Med",
+    "DOI": "10.1007/s41999-025-01214-y",
+    "ISSN": "1878-7649",
+    "issue": "4",
+    "issued": {
+      "date-parts": [
+        [
+          "2025"
+        ]
+      ]
+    },
+    "page": "1403–1413",
+    "PMCID": "PMC12378565",
+    "PMID": "40526338",
+    "source": "PubMed Central",
+    "title": "Improving usability of the STOPP/START version 3 criteria: development of a practice tool for clinicians, students and researchers",
+    "title-short": "Improving usability of the STOPP/START version 3 criteria",
+    "type": "article-journal",
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12378565/",
+    "volume": "16"
+  },
+  {
     "id": "delcore.yvettelacoursiere_2016",
     "abstract": "One third of obese women report obtaining preconception care. Only one third of those women state that weight issues were discussed at their visit. Obese women should be educated about the risks of pregnancy so they can make informed choices as to whether and when to conceive. Women should be encouraged to mitigate risk by losing weight and exercising before conception and understand complications of pregnancy within specific pregravid body mass index strata. This manuscript describes the risks and provides guidance on topics to include in the preconception visit of an obese woman.",
     "accessed": {
@@ -486,6 +727,36 @@
     "type": "article-journal",
     "URL": "https://www.ovid.com/00003081-201603000-00015",
     "volume": "59"
+  },
+  {
+    "id": "freeman.etal_2025",
+    "author": [
+      {
+        "family": "Freeman",
+        "given": "Kelly"
+      },
+      {
+        "family": "Goldstein",
+        "given": "David"
+      },
+      {
+        "family": "Thompson",
+        "given": "Charles"
+      }
+    ],
+    "citation-key": "freeman.etal_2025",
+    "edition": "2nd",
+    "issued": {
+      "date-parts": [
+        [
+          "2025"
+        ]
+      ]
+    },
+    "publisher": "Bardolf and Company",
+    "publisher-place": "Sarasota, Florida",
+    "title": "The Dysautonomia Project",
+    "type": "book"
   },
   {
     "id": "goodbred.langan_2023",
@@ -897,6 +1168,131 @@
     "type": "report"
   },
   {
+    "id": "oakley_2023",
+    "abstract": "Polymorphic eruption of pregnancy, PUPPP, Pruritic urticarial papules and plaques of pregnancy, Polymorphous pregnancy rash, Papular dermatitis of pregnancy. Authoritative facts from DermNet New Zealand.",
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          12,
+          2
+        ]
+      ]
+    },
+    "author": [
+      {
+        "family": "Oakley",
+        "given": ""
+      }
+    ],
+    "citation-key": "oakley_2023",
+    "container-title": "DermNet®",
+    "issued": {
+      "date-parts": [
+        [
+          "2023",
+          10,
+          26
+        ]
+      ]
+    },
+    "language": "en",
+    "title": "Polymorphic eruption of pregnancy. PUPPP",
+    "type": "webpage",
+    "URL": "https://dermnetnz.org/topics/polymorphic-eruption-of-pregnancy"
+  },
+  {
+    "id": "omahony.etal_2023",
+    "abstract": "To update and validate STOPP/START criteria for potentially inappropriate prescribing.",
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          12,
+          8
+        ]
+      ]
+    },
+    "author": [
+      {
+        "family": "O’Mahony",
+        "given": "Denis"
+      },
+      {
+        "family": "Cherubini",
+        "given": "Antonio"
+      },
+      {
+        "family": "Guiteras",
+        "given": "Anna Renom"
+      },
+      {
+        "family": "Denkinger",
+        "given": "Michael"
+      },
+      {
+        "family": "Beuscart",
+        "given": "Jean-Baptiste"
+      },
+      {
+        "family": "Onder",
+        "given": "Graziano"
+      },
+      {
+        "family": "Gudmundsson",
+        "given": "Adalsteinn"
+      },
+      {
+        "family": "Cruz-Jentoft",
+        "given": "Alfonso J."
+      },
+      {
+        "family": "Knol",
+        "given": "Wilma"
+      },
+      {
+        "family": "Bahat",
+        "given": "Gülistan"
+      },
+      {
+        "family": "Velde",
+        "given": "Nathalie",
+        "non-dropping-particle": "van der"
+      },
+      {
+        "family": "Petrovic",
+        "given": "Mirko"
+      },
+      {
+        "family": "Curtin",
+        "given": "Denis"
+      }
+    ],
+    "citation-key": "omahony.etal_2023",
+    "container-title": "European Geriatric Medicine",
+    "container-title-short": "Eur Geriatr Med",
+    "DOI": "10.1007/s41999-023-00777-y",
+    "ISSN": "1878-7657",
+    "issue": "4",
+    "issued": {
+      "date-parts": [
+        [
+          "2023",
+          8,
+          1
+        ]
+      ]
+    },
+    "language": "en",
+    "page": "625–632",
+    "source": "Springer Link",
+    "title": "STOPP/START criteria for potentially inappropriate prescribing in older people: version 3",
+    "title-short": "STOPP/START criteria for potentially inappropriate prescribing in older people",
+    "type": "article-journal",
+    "URL": "https://doi.org/10.1007/s41999-023-00777-y",
+    "volume": "14"
+  },
+  {
     "id": "rossen.etal_2023",
     "abstract": "This report describes an updated methodology to estimate overall and unintended pregnancy rates for the United States from 2010–2019, and examines differences by demographic factors. Machine learning models were used to impute missing information on induced abortions, and data integration methods were used to combine estimates of abortions, live births, and pregnancy losses to produce estimates of the total numbers of pregnancies occurring from 2010–2019 and corresponding pregnancy rates, along with outcomes related to unintended pregnancy.",
     "accessed": {
@@ -1057,6 +1453,91 @@
     "type": "article-journal",
     "URL": "https://www.ajog.org/article/S0002-9378(22)00283-6/fulltext",
     "volume": "227"
+  },
+  {
+    "id": "stanton.blumenthal_2019",
+    "abstract": "There are no significant differences in lactogenesis, breastfeeding, and infant growth parameters between immediate postpartum (IPP) and delayed insertion of LNG implants and IUDs. Labor and delivery and postpartum nurses have persistent erroneous beliefs that DMPA negatively affects breastfeeding. Patients desire to use contraception postpartum but prenatal counseling rates and practices are of variable content and quality.",
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          12,
+          2
+        ]
+      ]
+    },
+    "author": [
+      {
+        "family": "Stanton",
+        "given": "Taylor A."
+      },
+      {
+        "family": "Blumenthal",
+        "given": "Paul D."
+      }
+    ],
+    "citation-key": "stanton.blumenthal_2019",
+    "container-title": "Current Opinion in Obstetrics & Gynecology",
+    "DOI": "10.1097/GCO.0000000000000571",
+    "ISSN": "1040-872X, 1473-656X",
+    "issue": "6",
+    "issued": {
+      "date-parts": [
+        [
+          "2019",
+          12
+        ]
+      ]
+    },
+    "language": "en",
+    "page": "441–446",
+    "source": "DOI.org (Crossref)",
+    "title": "Postpartum hormonal contraception in breastfeeding women",
+    "type": "article-journal",
+    "URL": "https://journals.lww.com/10.1097/GCO.0000000000000571",
+    "volume": "31"
+  },
+  {
+    "id": "trevethan_2017",
+    "abstract": "Within the context of screening tests, it is important to avoid misconceptions about sensitivity, specificity, and predictive values. In this article, therefore, foundations are first established concerning these metrics along with the first of several aspects of pliability that should be recognized in relation to those metrics. Clarification is then provided about the definitions of sensitivity, specificity, and predictive values and why researchers and clinicians can misunderstand and misrepresent them. Arguments are made that sensitivity and specificity should usually be applied only in the context of describing a screening test’s attributes relative to a reference standard; that predictive values are more appropriate and informative in actual screening contexts, but that sensitivity and specificity can be used for screening decisions about individual people if they are extremely high; that predictive values need not always be high and might be used to advantage by adjusting the sensitivity and specificity of screening tests; that, in screening contexts, researchers should provide information about all four metrics and how they were derived; and that, where necessary, consumers of health research should have the skills to interpret those metrics effectively for maximum benefit to clients and the healthcare system.",
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          12,
+          4
+        ]
+      ]
+    },
+    "author": [
+      {
+        "family": "Trevethan",
+        "given": "Robert"
+      }
+    ],
+    "citation-key": "trevethan_2017",
+    "container-title": "Frontiers in Public Health",
+    "container-title-short": "Front Public Health",
+    "DOI": "10.3389/fpubh.2017.00307",
+    "ISSN": "2296-2565",
+    "issued": {
+      "date-parts": [
+        [
+          "2017",
+          11,
+          20
+        ]
+      ]
+    },
+    "page": "307",
+    "PMCID": "PMC5701930",
+    "PMID": "29209603",
+    "source": "PubMed Central",
+    "title": "Sensitivity, Specificity, and Predictive Values: Foundations, Pliabilities, and Pitfalls in Research and Practice",
+    "title-short": "Sensitivity, Specificity, and Predictive Values",
+    "type": "article-journal",
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5701930/",
+    "volume": "5"
   },
   {
     "id": "usdepartmentofhealthandhumanservices_2004",
