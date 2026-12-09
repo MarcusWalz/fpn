@@ -122,7 +122,7 @@ aliases: []
 - Reaction time increases w/ age as peripheral nerves slow.
 - Coordination often decreases but should not impair function
 
-### Gait and posturen (PT assessment)
+### Gait and posture (PT assessment)
 - gait velocity of < 1 m/sec = ⬆⬆ mortality risk
 - Aging has little effect on walking cadence or posture - Issues = dysfunction
   - Evaluate postural control w/ Romberg Test

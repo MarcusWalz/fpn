@@ -1,5 +1,5 @@
 ---
-title: Fludricortisone
+title: Fludrocortisone
 aliases: []
 ---
 

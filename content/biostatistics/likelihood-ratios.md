@@ -1,6 +1,6 @@
 ---
 title: Likelihood ratio
-aliases: []
+aliases: [+LR, -LR]
 ---
 
 **Positive likelihood ratio** = True (+)/False (+)

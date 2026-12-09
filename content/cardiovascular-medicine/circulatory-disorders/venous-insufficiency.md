@@ -1,13 +1,19 @@
 ---
 title: Venous Insufficiency
-aliases: []
+aliases: [CVI, VI]
 ---
 
 ## Overview
 
 ## Physical Exam
-Skin changes in lower extremities:
+Skin changes:
 - stasis dermatitis
 - hyperpigmentation
 - medial ankle ulceration
-- lipodermatosclerosis 
+- lipodermatosclerosis
+
+Prominent venous vessels:
+- telangiectasias
+- reticular veins
+- varicose veins
+

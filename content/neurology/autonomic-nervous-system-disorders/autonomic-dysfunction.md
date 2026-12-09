@@ -18,7 +18,7 @@ aliases: [dysautonomia]
 - **Fluid and Salt supplementation**: Hypovolemia and poor vasoconstriction are hallmark features. Na+ supports the SNS and adequate fluid intake increases plasma volume = enhanced venous return/preload
   - Recommends 2-4 L fluids + up to 10g salt daily
   - Monitor for fluid overload in pt w/ heart or renal disease
-  - Consider [fludricortisone](../../nephrology/pharmacology/fludricortisone.md) to promote renal sodium retention. 
+  - Consider [fludrocortisone](../../nephrology/pharmacology/fludrocortisone.md) to promote renal sodium retention. 
 - **Heat avoidance**: Heat causes vasodilation. Pt w/ autonomic dysfunction cannot counteract due to impaired baroreflex activity and inappropriate sympathetic tone. Morning is high-risk due to overnight diuresis and relative hypovolemia.
   - Lukewarm, brief showers while seated
   - Discourage excessively warm environments (hot tub, sauna, heated exercise)

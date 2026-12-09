@@ -455,6 +455,75 @@
     "volume": "149"
   },
   {
+    "id": "chung.etal_2008",
+    "abstract": "BackgroundObstructive sleep apnea (OSA) is a major risk factor for perioperative adverse events. However, no screening tool for OSA has been...",
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          12,
+          9
+        ]
+      ]
+    },
+    "author": [
+      {
+        "family": "Chung",
+        "given": "Frances"
+      },
+      {
+        "family": "Yegneswaran",
+        "given": "Balaji"
+      },
+      {
+        "family": "Liao",
+        "given": "Pu"
+      },
+      {
+        "family": "Chung",
+        "given": "Sharon A"
+      },
+      {
+        "family": "Vairavanathan",
+        "given": "Santhira"
+      },
+      {
+        "family": "Islam",
+        "given": "Sazzadul"
+      },
+      {
+        "family": "Khajehdehi",
+        "given": "Ali"
+      },
+      {
+        "family": "Shapiro",
+        "given": "Colin M."
+      }
+    ],
+    "citation-key": "chung.etal_2008",
+    "container-title": "Anesthesiology",
+    "DOI": "10.1097/ALN.0b013e31816d83e4",
+    "issue": "5",
+    "issued": {
+      "date-parts": [
+        [
+          "2008",
+          5,
+          1
+        ]
+      ]
+    },
+    "language": "en",
+    "page": "812–821",
+    "publisher": "American Society of Anesthesiology",
+    "source": "journals.lww.com",
+    "title": "STOP Questionnaire : Anesthesiology",
+    "title-short": "STOP Questionnaire",
+    "type": "article-journal",
+    "URL": "https://journals.lww.com/anesthesiology/abstract/10.1097/aln.0b013e31816d83e4~stop-questionnaire-a-tool-to-screen-patients-for-obstructive?redirectionsource=fulltextview",
+    "volume": "108"
+  },
+  {
     "id": "close.etal_2023",
     "abstract": "Primary care for women and other patients with similar reproductive potential can include a discussion about pregnancy and, depending on the patient’s intent, contraceptive care or preconception care. Folic acid supplementation of at least 400 mcg per day is recommended to reduce the risk of neural tube defects, because many pregnancies are unplanned. Having a body mass index of 18.5 to 24.9 kg per m2 before pregnancy also reduces complications. Patients with a history of bariatric surgery should delay pregnancy for at least 12 months post-procedure and ensure that their nutritional status is adequate before conception. It is essential to review the patient’s medications and chronic medical conditions to avoid teratogens and optimize treatment before conception to reduce maternal and fetal morbidity and mortality. Having a prepregnancy A1C level of less than 6.5% is strongly recommended for patients with diabetes mellitus to minimize congenital anomalies and complications. Vaccinations should be updated to prevent adverse outcomes related to infections. Infectious disease screenings should be updated before conception to allow for treatment, prophylaxis, or timing of pregnancy to avoid complications. Screening and counseling should be provided for substance use and potential environmental exposures to identify and mitigate detrimental exposures before pregnancy.",
     "accessed": {
@@ -759,6 +828,149 @@
     "type": "book"
   },
   {
+    "id": "geersing.etal_2014",
+    "abstract": "Objective To assess the accuracy of the Wells rule for excluding deep vein thrombosis and whether this accuracy applies to different subgroups of patients.\nDesign Meta-analysis of individual patient data.\nData sources Authors of 13 studies (n=10 002) provided their datasets, and these individual patient data were merged into one dataset.\nEligibility criteria Studies were eligible if they enrolled consecutive outpatients with suspected deep vein thrombosis, scored all variables of the Wells rule, and performed an appropriate reference standard.\nMain outcome measures Multilevel logistic regression models, including an interaction term for each subgroup, were used to estimate differences in predicted probabilities of deep vein thrombosis by the Wells rule. In addition, D-dimer testing was added to assess differences in the ability to exclude deep vein thrombosis using an unlikely score on the Wells rule combined with a negative D-dimer test result.\nResults Overall, increasing scores on the Wells rule were associated with an increasing probability of having deep vein thrombosis. Estimated probabilities were almost twofold higher in patients with cancer, in patients with suspected recurrent events, and (to a lesser extent) in males. An unlikely score on the Wells rule (≤1) combined with a negative D-dimer test result was associated with an extremely low probability of deep vein thrombosis (1.2%, 95% confidence interval 0.7% to 1.8%). This combination occurred in 29% (95% confidence interval 20% to 40%) of patients. These findings were consistent in subgroups defined by type of D-dimer assay (quantitative or qualitative), sex, and care setting (primary or hospital care). For patients with cancer, the combination of an unlikely score on the Wells rule and a negative D-dimer test result occurred in only 9% of patients and was associated with a 2.2% probability of deep vein thrombosis being present. In patients with suspected recurrent events, only the modified Wells rule (adding one point for the previous event) is safe.\nConclusion Combined with a negative D-dimer test result (both quantitative and qualitative), deep vein thrombosis can be excluded in patients with an unlikely score on the Wells rule. This finding is true for both sexes, as well as for patients presenting in primary and hospital care. In patients with cancer, the combination is neither safe nor efficient. For patients with suspected recurrent disease, one extra point should be added to the rule to enable a safe exclusion.",
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          12,
+          9
+        ]
+      ]
+    },
+    "author": [
+      {
+        "family": "Geersing",
+        "given": "G. J."
+      },
+      {
+        "family": "Zuithoff",
+        "given": "N. P. A."
+      },
+      {
+        "family": "Kearon",
+        "given": "C."
+      },
+      {
+        "family": "Anderson",
+        "given": "D. R."
+      },
+      {
+        "family": "Cate-Hoek",
+        "given": "A. J.",
+        "dropping-particle": "ten"
+      },
+      {
+        "family": "Elf",
+        "given": "J. L."
+      },
+      {
+        "family": "Bates",
+        "given": "S. M."
+      },
+      {
+        "family": "Hoes",
+        "given": "A. W."
+      },
+      {
+        "family": "Kraaijenhagen",
+        "given": "R. A."
+      },
+      {
+        "family": "Oudega",
+        "given": "R."
+      },
+      {
+        "family": "Schutgens",
+        "given": "R. E. G."
+      },
+      {
+        "family": "Stevens",
+        "given": "S. M."
+      },
+      {
+        "family": "Woller",
+        "given": "S. C."
+      },
+      {
+        "family": "Wells",
+        "given": "P. S."
+      },
+      {
+        "family": "Moons",
+        "given": "K. G. M."
+      }
+    ],
+    "citation-key": "geersing.etal_2014",
+    "container-title": "BMJ",
+    "container-title-short": "BMJ",
+    "DOI": "10.1136/bmj.g1340",
+    "ISSN": "1756-1833",
+    "issued": {
+      "date-parts": [
+        [
+          "2014",
+          3,
+          10
+        ]
+      ]
+    },
+    "language": "en",
+    "license": "© Geersing et al 2014. This is an Open Access article distributed in accordance with the Creative Commons Attribution Non Commercial (CC BY-NC 3.0) license, which permits others to distribute, remix, adapt, build upon this work non-commercially, and license their derivative works on different terms, provided the original work is properly cited and the use is non-commercial. See:  http://creativecommons.org/licenses/by-nc/3.0/.",
+    "page": "g1340",
+    "PMID": "24615063",
+    "publisher": "British Medical Journal Publishing Group",
+    "section": "Research",
+    "source": "www.bmj.com",
+    "title": "Exclusion of deep vein thrombosis using the Wells rule in clinically important subgroups: individual patient data meta-analysis",
+    "title-short": "Exclusion of deep vein thrombosis using the Wells rule in clinically important subgroups",
+    "type": "article-journal",
+    "URL": "https://www.bmj.com/content/348/bmj.g1340",
+    "volume": "348"
+  },
+  {
+    "id": "goodacre.etal_2005",
+    "abstract": "BACKGROUND: Clinical assessment of suspected deep venous thrombosis (DVT) should be based on systematically evaluated evidence.\nPURPOSE: To determine whether clinical findings, risk scores, and physicians' empirical judgments affect the likelihood of detecting DVT on definitive testing.\nDATA SOURCES: MEDLINE, EMBASE, CINAHL, Web of Science, Cochrane Database of Systematic Reviews, Cochrane Controlled Trials Register, Database of Reviews of Effectiveness, ACP Journal Club, and citation lists (1966 to January 2005).\nSTUDY SELECTION: Cohort studies published in English, French, Spanish, or Italian that compared clinical assessment with a reference standard.\nDATA EXTRACTION: The authors extracted standardized data, including setting, exclusions, population characteristics, reference standard, and results, and assessed quality against validated criteria.\nDATA SYNTHESIS: The authors combined data by using random-effects meta-analysis and, if appropriate, used meta-regression to identify covariates that predicted diagnostic accuracy. Only malignancy (likelihood ratio [LR], 2.71), previous DVT (LR, 2.25), recent immobilization (LR, 1.98), difference in calf diameter (LR, 1.80), and recent surgery (LR, 1.76) were useful for ruling in DVT, while only absence of calf swelling (LR, 0.67) or difference in calf diameter (LR, 0.57) was useful for ruling out DVT. The Wells clinical score was more valuable than the individual characteristics; it stratified patients into groups with high (LR, 5.2), intermediate, and low (LR, 0.25) probability of DVT. The Wells score seemed able to stratify patients by risk only for proximal DVT, and it performed better in cohorts that were younger or excluded patients with previous thromboembolism.\nLIMITATIONS: Pooled estimates were subject to substantial heterogeneity. This may limit extrapolation between observers and settings. Only published studies were included, so findings may be subject to publication bias.\nCONCLUSION: Individual clinical features are of limited value in diagnosing DVT. Overall assessment of clinical probability by using the Wells score is more useful.",
+    "author": [
+      {
+        "family": "Goodacre",
+        "given": "Steve"
+      },
+      {
+        "family": "Sutton",
+        "given": "Alex J."
+      },
+      {
+        "family": "Sampson",
+        "given": "Fiona C."
+      }
+    ],
+    "citation-key": "goodacre.etal_2005",
+    "container-title": "Annals of Internal Medicine",
+    "container-title-short": "Ann Intern Med",
+    "DOI": "10.7326/0003-4819-143-2-200507190-00012",
+    "ISSN": "1539-3704",
+    "issue": "2",
+    "issued": {
+      "date-parts": [
+        [
+          "2005",
+          7,
+          19
+        ]
+      ]
+    },
+    "language": "en",
+    "page": "129–139",
+    "PMID": "16027455",
+    "source": "PubMed",
+    "title": "Meta-analysis: The value of clinical assessment in the diagnosis of deep venous thrombosis",
+    "title-short": "Meta-analysis",
+    "type": "article-journal",
+    "volume": "143"
+  },
+  {
     "id": "goodbred.langan_2023",
     "abstract": "Chronic kidney disease (CKD) affects approximately 15% of the U.S. population, and many people are unaware of their diagnosis. Screening may be considered for patients with cardiovascular disease, diabetes mellitus, hypertension, age 60 years and older, family history of kidney disease, previous acute kidney injury, or preeclampsia. Diagnosis and staging of CKD are based on estimated glomerular filtration rate (eGFR), excessive urinary albumin excretion, or evidence of kidney parenchymal damage lasting more than three months. eGFR should be determined using the CKD-EPI creatinine equation without the race variable. Risk calculators are available to estimate the risk of progression to end-stage renal disease. When possible, serum cystatin C should be measured to confirm eGFR in patients with CKD. Blood pressure should be maintained at less than 140/90 mm Hg, with a systolic blood pressure target of 120 mm Hg or less for patients tolerant of therapy, using an angiotensin-converting enzyme inhibitor or angiotensin receptor blocker. Sodium-glucose cotransporter-2 inhibitors and metformin should be considered in patients with CKD and type 2 diabetes who have not reached their glycemic goal. Intravenous iodinated contrast media temporarily reduces eGFR and should be avoided in patients with advanced CKD. Interdisciplinary management of patients with CKD is important for reducing morbidity and mortality, and patients at high risk of progression to end-stage renal disease should be referred to a nephrologist.",
     "accessed": {
@@ -984,6 +1196,60 @@
     "type": "article-journal",
     "URL": "https://www.tandfonline.com/doi/abs/10.2147/NDT.S143965",
     "volume": "13"
+  },
+  {
+    "id": "jull.etal_2012",
+    "abstract": "Pentoxifylline for treating venous leg ulcers., Venous leg ulcers are a common, recurring and disabling condition. The mainstay of treatment is the use of firm compression bandages or stockings to support the veins of the leg. Some leg ulcers take many months or years to heal and treatment is aimed at preventing infection and speeding up healing. Pentoxifylline is a tablet taken to improve blood circulation. The review of trials suggests that pentoxifylline, 400 mg tablet taken three times a day, increases the chance of healing.",
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          12,
+          9
+        ]
+      ]
+    },
+    "author": [
+      {
+        "family": "Jull",
+        "given": "Andrew B"
+      },
+      {
+        "family": "Arroll",
+        "given": "Bruce"
+      },
+      {
+        "family": "Parag",
+        "given": "Varsha"
+      },
+      {
+        "family": "Waters",
+        "given": "Jill"
+      }
+    ],
+    "citation-key": "jull.etal_2012",
+    "container-title": "The Cochrane Database of Systematic Reviews",
+    "container-title-short": "Cochrane Database Syst Rev",
+    "DOI": "10.1002/14651858.CD001733.pub3",
+    "ISSN": "1469-493X",
+    "issue": "12",
+    "issued": {
+      "date-parts": [
+        [
+          "2012",
+          12,
+          12
+        ]
+      ]
+    },
+    "page": "CD001733",
+    "PMCID": "PMC7061323",
+    "PMID": "23235582",
+    "source": "PubMed Central",
+    "title": "Pentoxifylline for treating venous leg ulcers",
+    "type": "article-journal",
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7061323/",
+    "volume": "2012"
   },
   {
     "id": "knobler.etal_1986",
@@ -1413,6 +1679,52 @@
     "type": "article-journal"
   },
   {
+    "id": "pittler.ernst_2012",
+    "abstract": "Horse chestnut seed extract for long‐term or chronic venous insufficiency, Poor blood flow in the veins of the legs, known as chronic venous insufficiency, is a common health problem, particularly with ageing. It can cause leg pain, swelling (oedema), itchiness (pruritus) and tenseness as well as hardening of the skin (dermatosclerosis) and fatigue. Wearing compression stockings or socks helps but people may find them uncomfortable and do not always wear them. A seed extract of horse chestnut (Aesculus hippocastanum L.) is a herbal remedy used for venous insufficiency. Seventeen randomised controlled trials were included in the review. In all trials the extract was standardised to escin, which is the main active constituent of horse chestnut seed extract., Overall, the trials suggested an improvement in the symptoms of leg pain, oedema and pruritus with horse chestnut seed extract when taken as capsules over two to 16 weeks. Six placebo‐controlled studies (543 participants) reported a clear reduction of leg pain when the herbal extract was compared with placebo. Similar results were reported for oedema, leg volume, leg circumference and pruritis. The other studies which compared the extract with rutosides (four trials), pycnogenol (one trial) or compression stockings (two trials) reported no significant differences between the therapies for leg pain or a symptom score that included leg pain. The herbal extract was equivalent to rutosides, pycnogenol and compression on the other symptoms with the exception that it was inferior to pycnogenol on oedema., The adverse events reported (14 trials) were mild and infrequent. They included gastrointestinal complaints, dizziness, nausea, headache and pruritus, from six studies.",
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          12,
+          9
+        ]
+      ]
+    },
+    "author": [
+      {
+        "family": "Pittler",
+        "given": "Max H"
+      },
+      {
+        "family": "Ernst",
+        "given": "Edzard"
+      }
+    ],
+    "citation-key": "pittler.ernst_2012",
+    "container-title": "The Cochrane Database of Systematic Reviews",
+    "container-title-short": "Cochrane Database Syst Rev",
+    "DOI": "10.1002/14651858.CD003230.pub4",
+    "ISSN": "1469-493X",
+    "issue": "11",
+    "issued": {
+      "date-parts": [
+        [
+          "2012",
+          11,
+          14
+        ]
+      ]
+    },
+    "page": "CD003230",
+    "PMCID": "PMC7144685",
+    "PMID": "23152216",
+    "source": "PubMed Central",
+    "title": "Horse chestnut seed extract for chronic venous insufficiency",
+    "type": "article-journal",
+    "URL": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7144685/",
+    "volume": "2012"
+  },
+  {
     "id": "rossen.etal_2023",
     "abstract": "This report describes an updated methodology to estimate overall and unintended pregnancy rates for the United States from 2010–2019, and examines differences by demographic factors. Machine learning models were used to impute missing information on induced abortions, and data integration methods were used to combine estimates of abortions, live births, and pregnancy losses to produce estimates of the total numbers of pregnancies occurring from 2010–2019 and corresponding pregnancy rates, along with outcomes related to unintended pregnancy.",
     "accessed": {
@@ -1618,6 +1930,54 @@
     "volume": "31"
   },
   {
+    "id": "thompson.etal_2021",
+    "abstract": "PURPOSE: Manual lymphatic drainage (MLD) massage is widely accepted as a conservative treatment for lymphedema. This systematic review aims to examine the methodologies used in recent research and evaluate the effectiveness of MLD for those at-risk of or living with lymphedema.\nMETHODS: The electronic databases Embase, PubMed, CINAHL Complete and Cochrane Central Register of Controlled Trials were searched using relevant terms. Studies comparing MLD with another intervention or control in patients at-risk of or with lymphedema were included. Studies were critically appraised with the PEDro scale.\nRESULTS: Seventeen studies with a total of 867 female and two male participants were included. Only studies examining breast cancer-related lymphedema were identified. Some studies reported positive effects of MLD on volume reduction, quality of life and symptom-related outcomes compared with other treatments, while other studies reported no additional benefit of MLD as a component of complex decongestive therapy. In patients at-risk, MLD was reported to reduce incidence of lymphedema in some studies, while others reported no such benefits.\nCONCLUSIONS: The reviewed articles reported conflicting findings and were often limited by methodological issues. This review highlights the need for further experimental studies on the effectiveness of MLD in lymphedema.\nIMPLICATIONS FOR CANCER SURVIVORS: There is some evidence that MLD in early stages following breast cancer surgery may help prevent progression to clinical lymphedema. MLD may also provide additional benefits in volume reduction for mild lymphedema. However, in moderate to severe lymphedema, MLD may not provide additional benefit when combined with complex decongestive therapy.",
+    "author": [
+      {
+        "family": "Thompson",
+        "given": "Belinda"
+      },
+      {
+        "family": "Gaitatzis",
+        "given": "Katrina"
+      },
+      {
+        "family": "Janse de Jonge",
+        "given": "Xanne"
+      },
+      {
+        "family": "Blackwell",
+        "given": "Robbie"
+      },
+      {
+        "family": "Koelmeyer",
+        "given": "Louise A."
+      }
+    ],
+    "citation-key": "thompson.etal_2021",
+    "container-title": "Journal of Cancer Survivorship: Research and Practice",
+    "container-title-short": "J Cancer Surviv",
+    "DOI": "10.1007/s11764-020-00928-1",
+    "ISSN": "1932-2267",
+    "issue": "2",
+    "issued": {
+      "date-parts": [
+        [
+          "2021",
+          4
+        ]
+      ]
+    },
+    "language": "en",
+    "page": "244–258",
+    "PMID": "32803533",
+    "source": "PubMed",
+    "title": "Manual lymphatic drainage treatment for lymphedema: a systematic review of the literature",
+    "title-short": "Manual lymphatic drainage treatment for lymphedema",
+    "type": "article-journal",
+    "volume": "15"
+  },
+  {
     "id": "trevethan_2017",
     "abstract": "Within the context of screening tests, it is important to avoid misconceptions about sensitivity, specificity, and predictive values. In this article, therefore, foundations are first established concerning these metrics along with the first of several aspects of pliability that should be recognized in relation to those metrics. Clarification is then provided about the definitions of sensitivity, specificity, and predictive values and why researchers and clinicians can misunderstand and misrepresent them. Arguments are made that sensitivity and specificity should usually be applied only in the context of describing a screening test’s attributes relative to a reference standard; that predictive values are more appropriate and informative in actual screening contexts, but that sensitivity and specificity can be used for screening decisions about individual people if they are extremely high; that predictive values need not always be high and might be used to advantage by adjusting the sensitivity and specificity of screening tests; that, in screening contexts, researchers should provide information about all four metrics and how they were derived; and that, where necessary, consumers of health research should have the skills to interpret those metrics effectively for maximum benefit to clients and the healthcare system.",
     "accessed": {
@@ -1679,6 +2039,54 @@
     "publisher-place": "Rockville, Md. U.S.",
     "title": "Bone Health and Osteoporosis: A Report of the Surgeon General",
     "type": "report"
+  },
+  {
+    "id": "wells.etal_2006",
+    "abstract": "CONTEXT: Outpatients with suspected deep vein thrombosis (DVT) have nonspecific signs and symptoms. Missed DVT diagnosis may result in fatal pulmonary embolism. Since many patients may have DVT, a selective and efficient diagnostic process is needed.\nOBJECTIVE: To systematically review trials that determined the prevalence of DVT using clinical prediction rules either with or without D-dimer, for the diagnosis of DVT.\nDATA SOURCES: English- and French-language studies were identified from MEDLINE from 1990 to July 2004 and supplemented by a review of all relevant bibliographies.\nSTUDY SELECTION: We included studies that prospectively enrolled consecutive, unselected outpatients with suspected DVT and applied clinical prediction rules before D-dimer testing or diagnostic imaging. All studies included sufficient information to allow the calculation of the prevalence of DVT for at least 1 of the 3 clinical probability estimates (low, moderate, or high). We required that patients be followed up for a minimum 3-month period. Unless the clinical model incorporated prior DVT, studies were excluded if patients with a history of prior DVT were enrolled.\nDATA EXTRACTION: Two reviewers independently reviewed and abstracted data for estimating the prevalence of DVT, sensitivity, specificity, and likelihood ratios (LRs) of D-dimer in each of the 3 clinical probability estimates. Data for the D-dimer in all studies were pooled and analyzed as high-sensitivity/low-specificity test or a moderate-sensitivity/moderate-specificity test.\nDATA SYNTHESIS: Fourteen studies involving more than 8000 patients used 1 clinical prediction rule for diagnosing DVT, of which 11 incorporated D-dimer testing in the diagnostic algorithm. The prevalence of DVT in the low, moderate, and high clinical probability groups was 5.0% (95% CI, 4.0%-8.0%), 17% (95% CI, 13%-23%), and 53% (95% CI, 44%-61%), respectively. The overall prevalence of DVT was 19% (95% CI, 16%-23%). Pooling all studies, the sensitivity, specificity, and negative LRs of D-dimer testing in the low probability group were 88% (95% CI, 81%-92%), 72% (95% CI, 65%-78%), and 0.18% (95% CI, 0.12-0.18); in the moderate probability group: 90% (95% CI, 80%-95%), 58% (95% CI, 49%-67%), and 0.19% (95% CI, 0.11-0.32); and in the high probability group: 92% (95% CI, 85%-96%), 45% (95% CI, 37%-52%), and 0.16% (95% CI, 0.09-0.30). The LRs for a normal result on a high or moderately sensitive D-dimer assay among patients with: (1) low clinical suspicion were 0.10 (95% CI, 0.03-0.37) and 0.20 (95% CI, 0.12-0.31); (2) moderate clinical suspicion were 0.05 (95% CI, 0.01-0.21) and 0.23 (95% CI, 0.13-0.39); and (3) high clinical suspicion were 0.07 (95% CI, 0.03-0.18) and 0.15 (95% CI, 0.10-0.38).\nCONCLUSIONS: Diagnostic accuracy for DVT improves when clinical probability is estimated before diagnostic tests. Patients with low clinical probability on the predictive rule have prevalence of DVT of less than 5%. In low-probability patients with negative D-dimer results, diagnosis of DVT can be excluded without ultrasound; in patients with high clinical suspicion for DVT, results should not affect clinical decisions.",
+    "author": [
+      {
+        "family": "Wells",
+        "given": "Philip S."
+      },
+      {
+        "family": "Owen",
+        "given": "Carolyn"
+      },
+      {
+        "family": "Doucette",
+        "given": "Steve"
+      },
+      {
+        "family": "Fergusson",
+        "given": "Dean"
+      },
+      {
+        "family": "Tran",
+        "given": "Huyen"
+      }
+    ],
+    "citation-key": "wells.etal_2006",
+    "container-title": "JAMA",
+    "container-title-short": "JAMA",
+    "DOI": "10.1001/jama.295.2.199",
+    "ISSN": "1538-3598",
+    "issue": "2",
+    "issued": {
+      "date-parts": [
+        [
+          "2006",
+          1,
+          11
+        ]
+      ]
+    },
+    "language": "en",
+    "page": "199–207",
+    "PMID": "16403932",
+    "source": "PubMed",
+    "title": "Does this patient have deep vein thrombosis?",
+    "type": "article-journal",
+    "volume": "295"
   },
   {
     "id": "who_2012",
