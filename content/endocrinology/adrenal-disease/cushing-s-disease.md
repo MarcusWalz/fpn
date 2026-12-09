@@ -12,4 +12,4 @@ Excess [cortisol](../pathology-and-laboratory-medicine/cortisol.md) production
 - Adrenal tumor that secrets cortisol
 
 ## Presentation 
-- Weight gain, abdominal striae, hyperglycemia, and hypertension.
+- Weight gain, [abdominal striae](../../dermatology/general/abdominal-striae.md), hyperglycemia, and hypertension.

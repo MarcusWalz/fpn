@@ -14,6 +14,6 @@ High specificity = very good at identifying presence of specific disease = requi
 
 ![Diagram demonstrating the basis for deriving sensitivity, specificity, and positive and negative predictive values](images/specificity-mx8a831y.png)
 
-*Figure: Diagram demonstrating the basis for deriving sensitivity, specificity, and positive and negative predictive values. Source: [@trevethan_2017, figure 1]. Used under CC BY 4.0.*
+*Figure: Diagram demonstrating the basis for deriving [sensitivity](sensitivity.md), specificity, and positive and negative predictive values. Source: [@trevethan_2017, figure 1]. Used under CC BY 4.0.*
 
      Specificity = [d/(b+d)]x100

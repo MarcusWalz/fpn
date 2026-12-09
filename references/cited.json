@@ -804,6 +804,53 @@
     "volume": "108"
   },
   {
+    "id": "grada.phillips_2017",
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          12,
+          9
+        ]
+      ]
+    },
+    "author": [
+      {
+        "family": "Grada",
+        "given": "Ayman A."
+      },
+      {
+        "family": "Phillips",
+        "given": "Tania J."
+      }
+    ],
+    "citation-key": "grada.phillips_2017",
+    "container-title": "Journal of the American Academy of Dermatology",
+    "container-title-short": "Journal of the American Academy of Dermatology",
+    "DOI": "10.1016/j.jaad.2017.03.022",
+    "ISSN": "0190-9622, 1097-6787",
+    "issue": "6",
+    "issued": {
+      "date-parts": [
+        [
+          "2017",
+          12,
+          1
+        ]
+      ]
+    },
+    "language": "en",
+    "page": "1009–1020",
+    "PMID": "29132848",
+    "publisher": "Elsevier",
+    "source": "www.jaad.org",
+    "title": "Lymphedema: Pathophysiology and clinical manifestations",
+    "title-short": "Lymphedema",
+    "type": "article-journal",
+    "URL": "https://www.jaad.org/article/S0190-9622(17)30381-X/fulltext",
+    "volume": "77"
+  },
+  {
     "id": "halloran.ho_2025",
     "author": [
       {
@@ -1342,6 +1389,28 @@
     "type": "article-journal",
     "URL": "https://doi.org/10.1007/s41999-023-00777-y",
     "volume": "14"
+  },
+  {
+    "id": "patel_2022",
+    "author": [
+      {
+        "family": "Patel",
+        "given": "Hiten"
+      }
+    ],
+    "citation-key": "patel_2022",
+    "container-title": "American Family Physician",
+    "issued": {
+      "date-parts": [
+        [
+          "2022"
+        ]
+      ]
+    },
+    "language": "en",
+    "source": "Zotero",
+    "title": "Peripheral Edema: Evaluation and Management in Primary Care",
+    "type": "article-journal"
   },
   {
     "id": "rossen.etal_2023",

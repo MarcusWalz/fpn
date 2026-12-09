@@ -52,31 +52,28 @@ Note: BPSD = Behavioral and Psychiatric Symptoms of Dementia
 |Code|Descriptor|
 |---|---|
 |G1|**Ca2+ supplementation** as unlikely to benefit|
-|G2,3| Any drug for osteoporosis unlikely to benefit and may cause VTE/stroke|
-G4. Long-term oral NSAIDs
-Increased risk of side effects (peptic ulcer disease, bleeding, worsening heart failure, etc.) when taken regularly for ≥2 months [62–64]
-G5. Long-term oral steroids
-Increased risk of side effects (peptic ulcer disease, etc.) when taken regularly for ≥2 months. Consider careful dose reduction and gradual discontinuation [65]
-Section H: Urogenital system
-H1. 5-Alpha reductase inhibitors
-No benefit with long-term urinary bladder catheterisation [66, 67]
-H2. Alpha blockers
-No benefit with long-term urinary bladder catheterisation [66, 67]
-H3. Muscarinic antagonists
-No benefit with long-term urinary bladder catheterisation, unless clear history of painful detrusor hyperactivity [66, 67]
-Section I: Endocrine system
-I1. Diabetic oral agents
-Aim for monotherapy. Target of HbA1c < 8%/64 mmol/mol. Stringent glycaemic control is unnecessary [68]
-I2. ACE-inhibitors for diabetes
-Stop where prescribed only for prevention and treatment of diabetic nephropathy. There is no clear benefit in older people with advanced frailty with poor survival prognosis [69]
-I3. Angiotensin receptor blockers
-Stop where prescribed only for prevention and treatment of diabetic nephropathy. There is no clear benefit in older people with advanced frailty with poor survival prognosis [69]
-I4. Systemic oestrogens for menopausal symptoms
-Increases risk of stroke and VTE disease. Discontinue and only consider recommencing if recurrence of symptoms [57]
-Section J: Miscellaneous
-J1. Multi-vitamin combination supplements
-Discontinue when prescribed for prophylaxis rather than treatment
-J2. Nutritional supplements (other than vitamins)
-Discontinue when prescribed for prophylaxis rather than treatment [70]
-J3: Prophylactic antibiotics
-No firm evidence for prophylactic antibiotics to prevent recurrent cellulitis or UTIs [71–73]
+|G2,3| Any drug for [osteoporosis](../../orthopedics/general/osteoporosis.md) unlikely to benefit and may cause VTE/stroke|
+|G4| **[NSAIDs](../../pharmacology/analgesic-medications/nsaid.md)** ≥2 months as increased risk of side effects|
+|G5|**Steroids** ≥2 months as increased risk of side effects|
+
+## Section H: Urogenital system
+|Code|Descriptor|
+|---|---|
+|H1|**5-Alpha reductase inhibitors** as no benefit for LT urinary catheterization|
+|H2|**Alpha blockers** as no benefit for LT urinary catheterization|
+|H3|**Muscarinic antagonists** as no benefit with LT urinary catheterisation, unless clear history of painful detrusor hyperactivity|
+
+## Section I: Endocrine System
+|Code|Descriptor|
+|---|---|
+|I1|**Diabetic Oral Agents** Aim for monotherapy w/ target A1c <8%|
+|I2| ACE-inhibitors for [diabetes](../../endocrinology/diabetes-mellitus/diabetes-mellitus.md) and prevention|
+|I3| ARB - stop when for prevention|
+|I4| Systemic estrogens for vasomotor symptoms|
+
+## Section J: Miscellaneous
+|Code|Descriptor|
+|---|---|
+|J1|Multi-vitamins|
+|J2|Nutritional supplements if for prophylaxis|
+|J3|Prophylactic antibiotics|

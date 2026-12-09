@@ -1,5 +1,5 @@
 ---
-title: Physical Examination
+title: Physical Examination - GCA
 aliases: []
 ---
 
@@ -46,7 +46,7 @@ aliases: []
 - Normal age related findings:
   - Tophi of pinna
 - Evaluate for cerumen
-- Evaluate need for audiology w/ Hearing Handicap Inventory for the Elderly (HHIE)
+- Evaluate need for audiology w/ [Hearing Handicap Inventory for the Elderly](../../examination/hearing-handicap-inventory-for-the-elderly.md) (HHIE)
 
 ### Mouth
 - Remove dentures 

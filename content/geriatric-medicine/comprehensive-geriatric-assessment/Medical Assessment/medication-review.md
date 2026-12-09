@@ -19,7 +19,7 @@ aliases: []
 - Do you have any problems getting your medications? Can you swallow them OK? 
 4. Review current documented indication for each medication
 5. Complete Formal Systematic Reconciliation
-  - [STOPP-START](../../pharmacology/stopp-start.md), or STOPPFrail
+  - [STOPP-START](../../pharmacology/stopp-start.md), or [STOPPFrail](../../pharmacology/stoppfrail.md)
   - BEERS Criteria
   - Drug interaction checker
 6. Create Revision schedule and implement

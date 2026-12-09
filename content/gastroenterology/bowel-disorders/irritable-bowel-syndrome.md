@@ -5,7 +5,7 @@ aliases: [IBS]
 
 ## Overview
 
-- Diagnosed using the Rome IV Criteria
+- Diagnosed using the [Rome IV Criteria](../examination/rome-iv-criteria.md)
 
 ## Subtypes
 - IBS-D: Predominantly Diarrhea

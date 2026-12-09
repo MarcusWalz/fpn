@@ -22,6 +22,6 @@ aliases: []
 - XR may show chondrocalcinosis and degenerative joint changes
 
 ## Management
-- NSAIDs
+- [NSAIDs](../../pharmacology/analgesic-medications/nsaid.md)
 - Colchicine
 

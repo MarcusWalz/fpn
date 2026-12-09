@@ -83,7 +83,7 @@ aliases: [T2DM, Type 2 DM, T2 DM]
 | Good sleep quality | ↓↓↓ | ↓↓↓ | ↓↓↓ | ↓↓↓ | No data | ↓↓ | ↑↑↑ |
 | Chronotype/consistent timing | ↓↓ | No data | ↓↓ | No data | No data | ↓↓ | No data |
 
-## Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises
+## Glycemic Goals, [Hypoglycemia](../hypoglycemic-disorders/hypoglycemia.md), and Hyperglycemic Crises
 ### Glycemic Goals
 - A1c <7.0%
 - Preprandial plasma glucose 80-130 mg/dL
@@ -142,7 +142,7 @@ aliases: [T2DM, Type 2 DM, T2 DM]
 | Naltrexone/bupropion ER (13,186) | <span class="nowrap">• 16 mg/180 mg/BID.; 5%<br>• Placebo; 1.8%</span> | 56 | Constipation, nausea, headache, xerostomia, insomnia, ⬆ BP and HR | • Contraindications: Uncontrolled HTN or seizure, opioids, glaucoma.<br>• Risks: ⬆BP and HR, acute angle-closure glaucoma<br>**Boxed warning:**<br>• Risk of SI in people <24 years with depression |
 | *GLP-1 receptor agonist* | | | | |
 | Liraglutide (14,55,187)‖ | <span class="nowrap">• 3.0 mg/day; 6%<br>• 1.8 mg/day; 4.7%<br>• Placebo; 2%</span> | 56 | GI side effects (N/V/D, reflux, constipation) | The following apply to all GLP-1s:<br>• Discontinue prior to surgery b/c risk of pulmonary aspiration with general anesthesia or deep sedation |
-| Semaglutide (54,117,188) | <span class="nowrap">• 2.4 mg/week; 9.6%<br>• 1.0 mg/week; 7%<br>• Placebo; 3.4%</span> | | | • Risk: Pancreatitis; biliary disease, GI disorders (gastroparesis, SBO, ileus), diabetic retinopathy, nonarteritic anterior ischemic optic neuropathy, hypoglycemia <br>• Impact on oral drug absorption: may be impaired during dose titration <br>**Boxed warning:**<br>• do not use in individuals with Hx or Fhx of medullary thyroid cancer or MEN-2 |
+| Semaglutide (54,117,188) | <span class="nowrap">• 2.4 mg/week; 9.6%<br>• 1.0 mg/week; 7%<br>• Placebo; 3.4%</span> | | | • Risk: Pancreatitis; biliary disease, GI disorders (gastroparesis, SBO, ileus), diabetic retinopathy, nonarteritic anterior ischemic optic neuropathy, hypoglycemia <br>• Impact on oral drug absorption: may be impaired during dose titration <br>**Boxed warning:**<br>• do not use in individuals with Hx or Fhx of medullary [thyroid cancer](../thyroid-disease/thyroid-cancer.md) or MEN-2 |
 | *Dual GIP/GLP-1s* | | | | |
 | Tirzepatide (109,189) | <span class="nowrap">• 15 mg/week; 14.7%<br>• 10 mg weekly; 12.8%<br>• Placebo; 3.2%</span> | 72 | GI side effects (N/V/D, reflux, constipation) | Same as for GLP-1s, plus:<br>• Monitor effects of oral medications with narrow therapeutic index (warfarin) or whose efficacy is dependent on threshold concentration<br>• Advise individuals using oral contraceptives to switch to a nonoral contraceptive method or add a barrier method of contraception for 4 weeks after initiation and for 4 weeks after each dose escalation |
 

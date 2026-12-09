@@ -4,7 +4,7 @@ aliases: []
 ---
 
 ## Overview
-- Metabolites of catecholamines
+- Metabolites of [catecholamines](catecholamines.md)
 
 ## Diagnostic use
-- Pheochromocytoma: Urine Metanephrines
+- [Pheochromocytoma](../adrenal-disease/pheochromocytoma.md): Urine Metanephrines
