@@ -230,6 +230,29 @@
     "type": "report"
   },
   {
+    "id": "americancollegeofobstetriciansandgynecologists_2016",
+    "author": [
+      {
+        "family": "American College of Obstetricians and Gynecologists",
+        "given": ""
+      }
+    ],
+    "citation-key": "americancollegeofobstetriciansandgynecologists_2016",
+    "DOI": "10.1097/AOG.0000000000001588",
+    "issued": {
+      "date-parts": [
+        [
+          "2016"
+        ]
+      ]
+    },
+    "page": "e38-42",
+    "publisher": "OBSTETRICS & GYNECOLOGY",
+    "title": "Technology Assessment #12: Sonohysteropraphy",
+    "type": "article-journal",
+    "volume": "128"
+  },
+  {
     "id": "blumenthal.etal_2026",
     "accessed": {
       "date-parts": [
@@ -1140,6 +1163,61 @@
     "type": "article-journal",
     "URL": "https://www.aafp.org/afp/2023/0300/osteoporosis",
     "volume": "107"
+  },
+  {
+    "id": "hoffman.etal_2020a",
+    "abstract": "The endometrium is the source of most abnormal reproductive tract bleeding. It consists of two distinct zones, the functionalis layer and the basalis layer (Fig. 8-1). The basalis layer lies in direct contact with the myometrium and beneath the functionalis layer. The basalis serves as a reservoir for regeneration of the functionalis layer following menses. In contrast, the functionalis layer lines the uterine cavity and undergoes dramatic change throughout the menstrual cycle. It ultimately sloughs during menstruation. Histologically, the functionalis has a surface epithelium and underlying subepithelial capillary plexus. Beneath these are stroma, glands, and interspersed leukocytes (Fig. 33-1, p. 701).",
+    "accessed": {
+      "date-parts": [
+        [
+          "2026",
+          12,
+          13
+        ]
+      ]
+    },
+    "author": [
+      {
+        "family": "Hoffman",
+        "given": "Barbara L."
+      },
+      {
+        "family": "Schorge",
+        "given": "John O."
+      },
+      {
+        "family": "Halvorson",
+        "given": "Lisa M."
+      },
+      {
+        "family": "Hamid",
+        "given": "Cherine A."
+      },
+      {
+        "family": "Corton",
+        "given": "Marlene M."
+      },
+      {
+        "family": "Schaffer",
+        "given": "Joseph I."
+      }
+    ],
+    "citation-key": "hoffman.etal_2020a",
+    "container-title": "Williams Gynecology",
+    "edition": "4",
+    "issued": {
+      "date-parts": [
+        [
+          "2020"
+        ]
+      ]
+    },
+    "publisher": "McGraw-Hill Education",
+    "publisher-place": "New York, NY",
+    "source": "Access Medicine",
+    "title": "Abnormal Uterine Bleeding",
+    "type": "chapter",
+    "URL": "accessmedicine.mhmedical.com/content.aspx?aid=1171528733"
   },
   {
     "id": "hu.etal_2017",

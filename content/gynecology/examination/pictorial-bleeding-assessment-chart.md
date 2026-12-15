@@ -4,7 +4,7 @@ aliases: []
 ---
 
 ## Overview
-- Used to evaluate abnormal uterine bleeding
+- Used to evaluate [abnormal uterine bleeding](../symptoms/abnormal-uterine-bleeding.md)
 - Asks patients to record the number of sanitary products that are lightly, moderately, or completely saturated (daily) 
   - Tampons: ascending scores of 1, 5, and 10. 
   - Pads: ascending scores of 1, 5, and 20.

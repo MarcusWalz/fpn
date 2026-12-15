@@ -12,13 +12,13 @@ aliases: []
   - Every 28 ± 7 days
   - Average duration = 5 days
   - Blood loss typically < 80 mL. 
-- [Heavy Menstrual Bleeding](heavy-menstrual-bleeding.md)
-- [Prolonged Menstrual Bleeding](prolonged-menstrual-bleeding.md)
-- [Frequent Menstrual Bleeding](frequent-menstrual-bleeding.md)
-- [Infrequent Menstrual Bleeding](infrequent-menstrual-bleeding.md)
-- [Amenorrhea](amenorrhea.md)
-- [Irregular Menstrual Bleeding](irregular-menstrual-bleeding.md)
-- [Intermenstrual Bleeding](intermenstrual-bleeding.md)
+- [Heavy Menstrual Bleeding](../menstrual-disorders/heavy-menstrual-bleeding.md)
+- [Prolonged Menstrual Bleeding](../menstrual-disorders/prolonged-menstrual-bleeding.md)
+- [Frequent Menstrual Bleeding](../menstrual-disorders/frequent-menstrual-bleeding.md)
+- [Infrequent Menstrual Bleeding](../menstrual-disorders/infrequent-menstrual-bleeding.md)
+- [Amenorrhea](../menstrual-disorders/amenorrhea.md)
+- [Irregular Menstrual Bleeding](../menstrual-disorders/irregular-menstrual-bleeding.md)
+- [Intermenstrual Bleeding](../menstrual-disorders/intermenstrual-bleeding.md)
 
 ## Menstural Blood Loss/Menstruation Tracking options
 - [Pictorial Bleeding Assessment Chart](../examination/pictorial-bleeding-assessment-chart.md)
@@ -29,7 +29,7 @@ aliases: []
 ## Etiologies
 - Consider Age/Reproductive Status
 - Adolescence: Anovulation and coagulation defects
-- Adulthood: Pregnancy, STIs, leioyomas, adenomyosis, endometrial polyps
+- Adulthood: Pregnancy, STIs, leioyomas, adenomyosis, [endometrial polyps](../uterine-disorders/endometrial-polyps.md)
 - Perimenopause; Anovulation, neoplasms
 - Postmenopause: Neoplasms, endometrial atrophy, vaginal atrophy, polyps
 >- **PALM-COEIN** (Structural-Nonstructural)
@@ -78,7 +78,7 @@ aliases: []
 #### Transvaginal Ultrasound
 - For *endometrial lesions* -> endomerial thickness
   - 3.4 ± 1.2 mm ~ atrophic endometrium
-  - >99% NPV for endometrial cancer if ≤4mm
+  - (>99%) NPV for [endometrial cancer](../uterine-disorders/endometrial-cancer.md) if ≤4mm
 #### Saline-Infusion Ultrasound[@americancollegeofobstetriciansandgynecologists_2016]
 - AKA Hysterosonography
 - Provides detailed evaluation of endometrial cavity
@@ -87,11 +87,37 @@ aliases: []
 
 ## Endometrial Abnormalities
 - Unbalanced estrogen stimulation leads to a spectrum of arhitectural and cytologic changes
-  - Nomral proliferative-phase endometrium = regularly spaced glands w/in stroma at 1:1 ratio
-- Disordered Proliferative Endometrium
-- Endometrial Hyperplasia w/o atypia
-- Endometrial Intraepithelial Neoplasia 
+  - Normal proliferative-phase endometrium = regularly spaced glands w/in stroma at 1:1 ratio
+- [Disordered Proliferative Endometrium](../uterine-disorders/disordered-proliferative-endometrium.md)
+- [Endometrial Hyperplasia w/o atypia](../uterine-disorders/endometrial-hyperplasia-w-o-atypia.md)
+- [Endometrial Intraepithelial Neoplasia](../uterine-disorders/endometrial-intraepithelial-neoplasia.md) 
 - Endometrial Cancer
+- [Endometritis](../uterine-disorders/endometritis.md)
+
+## Structural Abnormalities
+- Uterine Enlargement - typically leiomyomas
+- Endometrial Polyps
+- Endocervical Polyps
+- Arteriovenous Malformations
+
+## External Sources
+- IUDs
+- Hormonal therapy ([COCs](../contraception-management/combination-oral-contraceptives.md), [progestin-only contraceptive methods](../contraception-management/progestin-only-contraceptive-methods.md), [HRT](../../endocrinology/general/hormone-replacement-therapy.md))
+- Anticoagulants
+
+## Systemic Causes
+- CKD
+- Liver disease
+- Thyroid disease
+- Coagulopathy
+
+
+## Ovulatory Disorders
+
+## Primary Endometrial Dysfunction
+
+
+
 
 
     

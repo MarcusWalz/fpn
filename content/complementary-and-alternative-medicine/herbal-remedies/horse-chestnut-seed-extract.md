@@ -4,7 +4,7 @@ aliases: [escin]
 ---
 
 ## Overview
-- 2012 Cochrane review article describes positve effects of herb on CVI signs and symptoms for short-term treatment (2 weeks)[@pittler.ernst_2012]
+- 2012 Cochrane review article describes positve effects of herb on [CVI](../../cardiovascular-medicine/circulatory-disorders/venous-insufficiency.md) signs and symptoms for short-term treatment (2 weeks)[@pittler.ernst_2012]
 - Long term safety is unclear
 
 ## Dosing

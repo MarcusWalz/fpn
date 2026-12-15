@@ -75,7 +75,7 @@ Note: *Not validated for men <50 yrs, children, or premenopausal women. Then use
 - Quit smoking 🫡
 - Discourage heavy alcohol consumption (4+ for men, 2+ for women)
 - Decrease Caffeine (<2.5 cups coffee/day)
-- Nutritious diet + Vitamin D (800 IU/day) and Calcium (1,200 IUD/day)Supplementation 
+- Nutritious diet + Vitamin D (800 IU/day) and Calcium (1,200 [IUD](../../gynecology/contraception-management/intrauterine-device.md)/day)Supplementation 
 
 ### Pharmacologic Treatment
 #### Bisphosphonates

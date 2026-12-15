@@ -8,7 +8,7 @@ aliases: [wells criteria, Wells criteria]
 - When paired with a (-) D-Dimer test, likelihood of DVT is <2%[@geersing.etal_2014]
 
 ## Evidence Basis
-+LR = 5.2[@goodacre.etal_2005]
+[+LR](../../biostatistics/likelihood-ratios.md) = 5.2[@goodacre.etal_2005]
 
 ## Criteria (3+ = high, 0 = low)[@wells.etal_2006]
 Criteria|Score

@@ -89,8 +89,8 @@ aliases: []
 - Lymphatic Surgery
 
 ### DVT
-- DOAC
-- Compression Stockings to prevent Postthrombotic syndrome
+- [DOAC](../../hematology-and-oncology/pharmacology/direct-acting-oral-anticoagulation.md)
+- Compression Stockings to prevent [Postthrombotic syndrome](../../hematology-and-oncology/coagulopathy/postthrombotic-syndrome.md)
 
   
 

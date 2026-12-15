@@ -24,7 +24,7 @@ aliases: []
 - Elephantiasis nostras verrucosa will eventually develop
 
 ## Differential Dx
-- CVI: Feet usually spared, hyperpigmentation [@grada.phillips_2017]
+- [CVI](../../cardiovascular-medicine/circulatory-disorders/venous-insufficiency.md): Feet usually spared, hyperpigmentation [@grada.phillips_2017]
 - Lipedema: Almost always tender, almost always emerges in girls a few years after puberty. Swelling stops abruptly @ malleoli
 - Cardiac/Renal Failure: Almost always pitting edema, improves w/ elevation
 
